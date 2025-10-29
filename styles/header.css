@@ -1,0 +1,137 @@
+/* ==============================
+   HEADER
+============================== */
+header {
+    width: 100%;
+    padding: 12px 8%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#nav_logo img#logo {
+    height: 120px; /* desktop */
+    width: auto;
+}
+
+#navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Menu desktop */
+#as {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: var(--color-neutral-1);
+    font-weight: 600;
+}
+
+.nav-item.active a {
+    color: var(--color-primary-6);
+    border-bottom: 3px solid var(--color-primary-6);
+}
+
+/* Botão desktop */
+#navbar .btn-default.desktop-only {
+    background-color: var(--color-primary-5);
+    border: none;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#navbar .btn-default.desktop-only:hover {
+    background-color: var(--color-primary-4);
+}
+
+/* ==============================
+   MENU MOBILE
+============================== */
+#mobile_btn {
+    display: none;
+    font-size: 1.5rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: var(--color-neutral-1);
+}
+
+#mobile_menu {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    background-color: #f9f9f9; /* fundo claro */
+    padding: 80px 20px 20px 20px;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+    z-index: 998;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+}
+
+#mobile_menu.active {
+    transform: translateX(0);
+}
+
+/* Lista do menu mobile */
+#mobile_nav_list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none; /* remove pontos */
+}
+
+#mobile_nav_list .nav-item a {
+    color: #333; /* escuro para contraste */
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 10px 0;
+    display: block;
+    transition: color 0.2s ease;
+}
+
+#mobile_nav_list .nav-item a:hover,
+#mobile_nav_list .nav-item.active a {
+    color: var(--color-primary-6);
+}
+
+/* ==============================
+   RESPONSIVO
+============================== */
+@media screen and (max-width: 1170px) {
+    #as,
+    #navbar .btn-default.desktop-only {
+        display: none;
+    }
+
+    #mobile_btn {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #nav_logo img#logo {
+        height: 80px;
+    }
+}

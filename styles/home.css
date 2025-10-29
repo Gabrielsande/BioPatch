@@ -1,0 +1,221 @@
+/* ==============================
+   HERO / HOME
+============================== */
+#home {
+    display: flex;
+    min-height: calc(100vh - 94px);
+    position: relative;
+    margin-top: 94px; /* compensação do header fixo */
+    width: 100%;
+}
+
+#cta {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 5%;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.cta-left {
+    flex: 1;
+}
+
+.cta-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+/* Título e descrição */
+#cta .title {
+    font-size: 4rem;
+    color: var(--color-neutral-1);
+}
+
+#cta .title span {
+    color: var(--color-primary-6);
+}
+
+#cta .description {
+    font-size: 1.2rem;
+}
+
+/* Imagem do Hero acima dos botões */
+.cta-image {
+    width: 280px;
+    max-width: 70%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Wrapper dos botões e redes sociais */
+.cta-buttons-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 24px; /* espaço entre CTA e redes sociais */
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Botões CTA */
+#cta_buttons a {
+    text-decoration: none;
+    color: var(--color-neutral-1);
+}
+
+/* Redes sociais */
+.social-media-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.social-media-buttons a {
+    color: var(--color-neutral-1);
+    font-size: 1.6rem;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-media-buttons a:hover {
+    color: var(--color-primary-6);
+    transform: scale(1.15);
+}
+
+/* Banner decorativo */
+#banner {
+    display: flex;
+    align-items: start;
+    justify-content: end;
+    width: 70%;
+    z-index: 2;
+}
+
+#banner img {
+    height: 100%;
+    width: fit-content;
+}
+
+.shape {
+    background-color: var(--color-primary-2);
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    border-radius: 40% 30% 0% 20%;
+    top: 0;
+    right: 0;
+    z-index: 1;
+}
+
+/* ==============================
+   FEATURES / RECURSOS
+============================== */
+#features {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#features .section-title {
+    color: white;
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+}
+
+#features .section-subtitle {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+}
+
+#feature_cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.feature {
+    background-color: #66bb6a;
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1 1 250px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+}
+
+.feature img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.feature h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    font-size: 1rem;
+}
+
+/* ==============================
+   MEDIA QUERIES
+============================== */
+@media screen and (max-width: 1170px) {
+    #home {
+        flex-direction: column;
+        min-height: 100%;
+        padding-top: 0px;
+    }
+
+    .cta-left, .cta-right {
+        flex: unset;
+    }
+
+    #cta {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .cta-image {
+        width: 220px;
+        margin-bottom: 15px;
+    }
+
+    .cta-buttons-wrapper {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #feature_cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #nav_logo img#logo {
+        height: 100px;
+    }
+
+    #cta .title {
+        font-size: 2.5rem;
+    }
+
+    #cta .description {
+        font-size: 1rem;
+    }
+}
